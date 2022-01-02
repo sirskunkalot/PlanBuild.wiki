@@ -19,7 +19,7 @@ SnapPoint lines are Vector3 coordinates relative to the center of the blueprint 
 
 Piece lines consist of the prefab name, a category, a Vector3 for the position relative to the center of the blueprint, a Quaternion for rotation and additional information divided by semicolons (`;`):
 
-0. Piece prefab name as string
+0. Piece prefab name as `string`
 0. Original piece category as `string`
 0. X coordinate of the position as `float`
 0. Y coordinate of the position as `float`
